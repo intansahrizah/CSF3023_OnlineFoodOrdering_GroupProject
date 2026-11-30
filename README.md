@@ -10,9 +10,10 @@ This project focuses on the analysis and design of an Online Food Ordering Syste
 
 | No. | Name | Matric Number | GitHub Username | Roles |
 |---|---|---|---|---|
-| 1 | [Name] | [ID] | [Username] | Introduction & Requirements |
-| 2 | [NUR KYRA MIZA BINTI MOHD NAHAR] | [S85017] | [KyraMiza04] | Pseudocode & Flowcharts |
-| 3 | [Name] | [ID] | [Username] | Formatting & Compilation |
+| 1 | NUR KYRA MIZA BINTI MOHD NAHAR | S85017  | KyraMiza04 | Introduction & Requirements |
+| 2 | NUR INTAN SAHRIZAH BINTI OTHMAN | S88301 | intanSahrizah | Pseudocode & Flowcharts |
+| 3 | NURUL INSYIRAH AINAA BINTI MAZLAN | S87054 | Nrlinsyirah | Formatting & Compiling|
+
 
 ### Project Structure
 - `introduction/` – System background and purpose
@@ -20,3 +21,4 @@ This project focuses on the analysis and design of an Online Food Ordering Syste
 - `flowcharts/` – Five flowcharts
 - `pseudocode/` – Five pseudocode sections
 - `report/` – Final PDF report
+
