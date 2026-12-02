@@ -11,7 +11,7 @@ This project focuses on the analysis and design of an Online Food Ordering Syste
 | No. | Name | Matric Number | GitHub Username | Roles |
 |---|---|---|---|---|
 | 1 | NUR KYRA MIZA BINTI MOHD NAHAR | S85017  | KyraMiza04 | Introduction & Requirements |
-| 2 | NUR INTAN SAHRIZAH BINTI OTHMAN | S88301 | IntanSahrizah | Pseudocode & Flowcharts |
+| 2 | NUR INTAN SAHRIZAH BINTI OTHMAN | S88301 | intansahrizah | Pseudocode & Flowcharts |
 | 3 | NURUL INSYIRAH AINAA BINTI MAZLAN | S87054 | Nrlinsyirah | Formatting & Compiling|
 
 
