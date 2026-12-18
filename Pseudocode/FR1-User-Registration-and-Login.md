@@ -1,32 +1,33 @@
 START
-  DISPLAY "1. Register"
-  DISPLAY "2. Login"
 
-  INPUT choice
-  
-  IF choice == 1 THEN
+    DISPLAY "1. Register"
+    DISPLAY "2. Login"
 
-    INPUT name
-    INPUT email
-    INPUT password
+    INPUT choice
 
-    SAVE user details to Database
+    IF choice == 1 THEN
 
-    DISPLAY "Registration Successful"
-    
-  ELSE IF choice == 2 THEN
+        INPUT name
+        INPUT email
+        INPUT password
 
-    INPUT email
-    INPUT password
+        SAVE user details TO Database
 
-    CHECK user in Database
+        DISPLAY "Registration Successful"
 
-    IF user exists AND password is correct THEN
-      DISPLAY "Login Successful"
-    ELSE
-      DISPLAY "Login Failed"
+    ELSE IF choice == 2 THEN
+
+        INPUT email
+        INPUT password
+
+        CHECK user in Database
+
+        IF user exists AND password is correct THEN
+            DISPLAY "Login Successful"
+        ELSE
+            DISPLAY "Login Failed"
+        END IF
+
     END IF
-
-  END IF
 
 END
