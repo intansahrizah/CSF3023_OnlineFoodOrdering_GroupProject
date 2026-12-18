@@ -1,5 +1,4 @@
 START
-
   DISPLAY "1. Register"
   DISPLAY "2. Login"
 
