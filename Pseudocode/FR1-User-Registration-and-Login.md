@@ -7,7 +7,6 @@ START
 
     IF choice == 1 THEN
 
-        INPUT name
         INPUT email
         INPUT password
 
